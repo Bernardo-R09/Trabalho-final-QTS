@@ -1,6 +1,6 @@
 //Ryan Montessi - 2º D.S - 2026
 
-let { validarNome, calcularBonusXP } = require("../src/xp.test.js")
+let { validarNome, calcularBonusXP } = require("../src/xp.js")
 
 
 describe("Módulo de Validação de Nomes", () => {
